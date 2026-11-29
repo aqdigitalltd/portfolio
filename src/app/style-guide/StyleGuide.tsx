@@ -1,8 +1,21 @@
 "use client"
-
 import Button from "@/components/Button"
+import Tag from "@/components/Tag"
 
 export default function StyleGuide() {
+  const tags = [
+    'React',
+    'Next.js',
+    'TypeScript',
+    'Git',
+    'GitHub',
+    'JavaScript',
+    'HTML',
+    'CSS',
+    'Java',
+    'Python',
+  ]
+
   return (
     <div className="mx-auto max-w-site p-8">
       <h1 className="text-section font-semibold tracking-display">
@@ -10,13 +23,16 @@ export default function StyleGuide() {
       </h1>
 
       <section aria-labelledby="buttons-heading" className="mt-16">
-        <h2 className="text-2xl font-semibold">Buttons</h2>
+        <h2 id="buttons-heading" className="text-2xl font-semibold">
+          Buttons
+        </h2>
+
         <div className="mt-6">
           <div className="mt-5 flex flex-col gap-4">
             <div>
               <p className="pb-1">Primary</p>
               <div className="flex gap-4">
-                <Button size="large" variant="primary" label="deafult" />
+                <Button size="large" variant="primary" label="default" />
                 <Button
                   size="large"
                   variant="primary"
@@ -25,10 +41,11 @@ export default function StyleGuide() {
                 />
               </div>
             </div>
+
             <div>
               <p className="pb-1">Secondary</p>
               <div className="flex gap-4">
-                <Button size="large" variant="secondary" label="deafult1" />
+                <Button size="large" variant="secondary" label="default1" />
                 <Button
                   size="large"
                   variant="secondary"
@@ -38,6 +55,18 @@ export default function StyleGuide() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="tags-heading" className="mt-16">
+        <h2 id="tags-heading" className="text-base font-semibold">
+          Tags
+        </h2>
+
+        <div className="inline-flex flex-wrap gap-2 border border-solid border-black max-w-2xs">
+          {tags.map(label => (
+            <Tag key={label} label={label} />
+          ))}
         </div>
       </section>
     </div>
