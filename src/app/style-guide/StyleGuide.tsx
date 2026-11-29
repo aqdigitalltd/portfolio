@@ -4,16 +4,16 @@ import Tag from "@/components/Tag"
 
 export default function StyleGuide() {
   const tags = [
-    'React',
-    'Next.js',
-    'TypeScript',
-    'Git',
-    'GitHub',
-    'JavaScript',
-    'HTML',
-    'CSS',
-    'Java',
-    'Python',
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Git",
+    "GitHub",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Java",
+    "Python",
   ]
 
   return (
@@ -64,7 +64,7 @@ export default function StyleGuide() {
         </h2>
 
         <div className="inline-flex flex-wrap gap-2 border border-solid border-black max-w-2xs">
-          {tags.map(label => (
+          {tags.map((label) => (
             <Tag key={label} label={label} />
           ))}
         </div>
