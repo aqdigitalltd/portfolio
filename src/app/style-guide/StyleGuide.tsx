@@ -74,12 +74,13 @@ export default function StyleGuide() {
         <h2 id="services-heading" className="text-2xl font-semibold">
           Services
         </h2>
-    
-    <div className="mt-10 md:w-150">
-     <ServiceCard
-    title="Web Development"
-    body="Building modern and responsive websites." />
-     </div>
+
+        <div className="mt-10 md:w-150">
+          <ServiceCard
+            title="Web Development"
+            body="Building modern and responsive websites."
+          />
+        </div>
       </section>
     </div>
   )
