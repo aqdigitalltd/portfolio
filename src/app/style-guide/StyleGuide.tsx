@@ -2,6 +2,7 @@
 import Button from "@/components/Button"
 import Tag from "@/components/Tag"
 import ServiceCard from "@/components/ServiceCard"
+import BurgerMenu from "@/components/BurgerMenu"
 
 export default function StyleGuide() {
   const tags = [
@@ -80,6 +81,17 @@ export default function StyleGuide() {
             title="Web Development"
             body="Building modern and responsive websites."
           />
+        </div>
+      </section>
+
+      <section aria-labelledby="burger-menu-heading" className="mt-16">
+        <h2 id="burger-menu-heading" className="text-2xl font-semibold">
+          Burger Menu
+        </h2>
+
+        <div className="mt-6 flex flex-col gap-2">
+          <p>Burger Menu</p>
+          <BurgerMenu />
         </div>
       </section>
     </div>
