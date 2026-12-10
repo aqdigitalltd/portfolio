@@ -1,6 +1,8 @@
 "use client"
 import Button from "@/components/Button"
 import Tag from "@/components/Tag"
+import ServiceCard from "@/components/ServiceCard"
+import BurgerMenu from "@/components/BurgerMenu"
 
 export default function StyleGuide() {
   const tags = [
@@ -67,6 +69,25 @@ export default function StyleGuide() {
           {tags.map((label) => (
             <Tag key={label} label={label} />
           ))}
+        </div>
+      </section>
+      <section aria-labelledby="services-heading" className="mt-16">
+        <h2 id="services-heading" className="text-2xl font-semibold">
+          Services
+        </h2>
+
+        <div className="mt-10 md:w-150">
+          <ServiceCard
+            title="Web Development"
+            body="Building modern and responsive websites."
+          />
+        </div>
+      </section>
+
+      <section className="mt-16">
+        <h2 className="text-2xl font-semibold">Burger Menu</h2>
+        <div className="mt-6 flex flex-col gap-2">
+          <BurgerMenu />
         </div>
       </section>
     </div>
