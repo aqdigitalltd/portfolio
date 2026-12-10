@@ -88,9 +88,7 @@ export default function StyleGuide() {
         <h2 id="burger-menu-heading" className="text-2xl font-semibold">
           Burger Menu
         </h2>
-
         <div className="mt-6 flex flex-col gap-2">
-          <p>Burger Menu</p>
           <BurgerMenu />
         </div>
       </section>
