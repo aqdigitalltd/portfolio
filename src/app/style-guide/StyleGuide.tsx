@@ -84,10 +84,8 @@ export default function StyleGuide() {
         </div>
       </section>
 
-      <section aria-labelledby="burger-menu-heading" className="mt-16">
-        <h2 id="burger-menu-heading" className="text-2xl font-semibold">
-          Burger Menu
-        </h2>
+      <section className="mt-16">
+        <h2 className="text-2xl font-semibold">Burger Menu</h2>
         <div className="mt-6 flex flex-col gap-2">
           <BurgerMenu />
         </div>
